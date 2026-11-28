@@ -25,25 +25,25 @@ export const PublicNavigation = ({
 
         <span className="h-8 w-px bg-[#d8cbd1]" />
 
+        <a
+          href={mapsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex flex-col  items-center gap-1 text-[#563b4c] transition-colors hover:text-[#ae3156]"
+        >
+          <MapPin className="text-xl" />
+          <span className="text-sm w-min">Como chegar</span>
+        </a>
+
+        <span className="h-8 w-px bg-[#d8cbd1]" />
+
         <Link
-          to="/presentes"
+          to="/gifts"
           className="flex flex-col items-center gap-1 text-[#563b4c] transition-colors hover:text-[#ae3156]"
         >
           <Gift className="text-xl" />
           <span className="text-sm">Presentes</span>
         </Link>
-
-        <span className="h-8 w-px bg-[#d8cbd1]" />
-
-        <a
-          href={mapsUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex flex-col items-center gap-1 text-[#563b4c] transition-colors hover:text-[#ae3156]"
-        >
-          <MapPin className="text-xl" />
-          <span className="text-sm">Como chegar</span>
-        </a>
 
       </div>
     </nav>
