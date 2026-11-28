@@ -7,7 +7,7 @@ export const App = () => {
     return (
         <Routes>
             <Route path="/" element={<Home/>} />
-            <Route path="/Presentes" element={<Presentes/>} />
+            <Route path="/presentes" element={<Presentes/>} />
             <Route path="/admin" element={<h1>Painel administrativo</h1>} />
         </Routes>
     )

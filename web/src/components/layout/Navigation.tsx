@@ -12,8 +12,8 @@ export const PublicNavigation = ({
   mapsUrl,
 }: PublicNavigationProps) => {
   return (
-    <nav className="mt-6 border-t border-[#e5dce0] pt-4">
-      <div className="flex items-center justify-center gap-6">
+    <nav className="mt-6 border-t border-[#e5dce0] pt-3 pb-3">
+      <div className="flex items-center justify-between px-8">
 
         <Link
           to="/"
@@ -25,6 +25,16 @@ export const PublicNavigation = ({
 
         <span className="h-8 w-px bg-[#d8cbd1]" />
 
+        <Link
+          to="/presentes"
+          className="flex flex-col items-center gap-1 text-[#563b4c] transition-colors hover:text-[#ae3156]"
+        >
+          <Gift className="text-xl" />
+          <span className="text-sm">Presentes</span>
+        </Link>
+
+        <span className="h-8 w-px bg-[#d8cbd1]" />
+
         <a
           href={mapsUrl}
           target="_blank"
@@ -32,18 +42,8 @@ export const PublicNavigation = ({
           className="flex flex-col  items-center gap-1 text-[#563b4c] transition-colors hover:text-[#ae3156]"
         >
           <MapPin className="text-xl" />
-          <span className="text-sm w-min">Como chegar</span>
+          <span className="text-sm">Como chegar</span>
         </a>
-
-        <span className="h-8 w-px bg-[#d8cbd1]" />
-
-        <Link
-          to="/gifts"
-          className="flex flex-col items-center gap-1 text-[#563b4c] transition-colors hover:text-[#ae3156]"
-        >
-          <Gift className="text-xl" />
-          <span className="text-sm">Presentes</span>
-        </Link>
 
       </div>
     </nav>
