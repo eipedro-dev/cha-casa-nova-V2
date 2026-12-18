@@ -1,0 +1,30 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum GiftStatus {
+  AVAILABLE
+  RESERVED
+}
+
+model Gift {
+  id          String     @id @default(uuid())
+  name        String
+  description String     @default("")
+  price       Decimal    @db.Decimal(10, 2)
+  imageUrl    String?
+  purchaseUrl String?
+  status      GiftStatus @default(AVAILABLE)
+  reservedBy  String?
+  reservedAt  DateTime?
+  createdAt   DateTime   @default(now())
+  updatedAt   DateTime   @updatedAt
+
+  @@index([status])
+  @@map("gifts")
+}
